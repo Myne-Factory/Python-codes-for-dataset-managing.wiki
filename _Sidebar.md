@@ -1,2 +1,2 @@
-****Scripts****<br>
+****Scripts****
 * [PromptGenerator.py](PromptGenerator.py)
